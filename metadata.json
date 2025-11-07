@@ -1,0 +1,5 @@
+{
+  "name": "GospelTraderX - The Intelligent Forex Companion",
+  "description": "An AI-powered Forex trading and analysis app that uses image recognition to analyze market charts, provide predictions, and offer educational insights. This MVP focuses on the core AI chart analysis feature.",
+  "requestFramePermissions": []
+}
